@@ -14,13 +14,11 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: dac18093bc590afbd33e358582b3f1c703ce23e1
+source-git-commit: 4c1dca61c567664d247782accf2a73b548eff8d4
 workflow-type: tm+mt
-source-wordcount: 1640
+source-wordcount: '1551'
 ht-degree: 37%
-
 ---
-
 # Cloud Manager UI の操作 {#navigation}
 
 Cloud Manager UI の整理方法と、プログラムと環境を管理する操作方法について説明します。
@@ -59,14 +57,13 @@ Cloud Manager UI は、主に次の 2 つのグラフィカルインターフェ
 
 | 領域 | 説明 |
 | --- | --- |
-| ![&#x200B; メニューアイコン、ハンバーガー](https://spectrum.adobe.com/static/icons/workflow_18/Smock_ShowMenu_18_N.svg)を表示 | 個々のプログラムの特定の部分に対するタブへのアクセスを提供するドロップダウンメニュー。<br> プログラムのサービスの種類（AMSまたはAEMaaCS）を判断するには、このドキュメントの[&#x200B; プログラムカードの節](#program-cards)を参照してください。 |
+| メニューアイコン、ハンバーガーを表示 | 個々のプログラムの特定の部分に対するタブへのアクセスを提供するドロップダウンメニュー。<br> プログラムのサービスの種類（AMSまたはAEMaaCS）を判断するには、このドキュメントの[&#x200B; プログラムカードの節](#program-cards)を参照してください。 |
 | ![Adobeの赤と白のアイコン &#x200B;](/help/getting-started/assets/AdobeLogoWhiteOnRed.svg) Cloud Manager | Cloud Managerの場所に関係なく、Cloud Managerの&#x200B;**マイプログラム** コンソールをクリックして開きます。 |
 | *`Name of selected organization`* | 組織セレクターには、現在ログインしている組織（この例では、*Foundation Internal*）が表示されます。 Adobe IDが複数の組織に関連付けられている場合は、クリックして別の組織に切り替えます。 |
 | ![&#x200B; フィードバックアイコン &#x200B;](/help/getting-started/assets/AppComment.svg) フィードバック | クリックして、Cloud Managerに関するAdobeへのフィードバックを提供します。 |
-| ![AI アシスタント アイコン &#x200B;](/help/getting-started/assets/AIChat.svg) | AI アシスタントは、AEM関連のクエリに対する回答を効率的に見つけるように設計された、会話型インターフェイスを提供します。 [AI アシスタント &#x200B;](https://experienceleague.adobe.com/ja/docs/experience-manager-65/content/ai-in-aem/ai-assistant/ai-assistant-in-aem#)を参照 |
-| ![ヘルプアイコン](https://spectrum.adobe.com/static/icons/workflow_18/Smock_HelpOutline_18_N.svg) | クリックすると、学習およびサポートリソースに素早くアクセスできます。 |
+| ヘルプアイコン | クリックすると、学習およびサポートリソースに素早くアクセスできます。 |
 | ![&#x200B; ホワイトベルのアイコン &#x200B;](/help/getting-started/assets/Bell.svg) | クリックすると、現在割り当てられている未完了の[通知](/help/using/notifications.md)の数が表示されます |
-| ![&#x200B; アプリアイコン &#x200B;](https://spectrum.adobe.com/static/icons/workflow_18/Smock_Apps_18_N.svg) | AEM ホームページとAEM ソリューションの間をすばやく移動するには、クリックします |
+| アプリアイコン | AEM ホームページとAEM ソリューションの間をすばやく移動するには、クリックします |
 | *`Dynamic Account icon`* | ユーザーの写真をクリックして、**アカウント設定**&#x200B;および&#x200B;**プログラム設定**&#x200B;にアクセスするか、ログアウトします。<br> ユーザー画像を追加しないことを選択した場合、アイコンがランダムに割り当てられます（上のツールバー画像を参照）。 |
 
 <!--
@@ -118,8 +115,8 @@ Cloud Manager UI は、主に次の 2 つのグラフィカルインターフェ
   * 作成日
   * プログラム名
   * ステータス
-* ![並べ替え順序の下のアイコン &#x200B;](https://spectrum.adobe.com/static/icons/workflow_18/Smock_SortOrderDown_18_N.svg) / ![並べ替え順序の上のアイコン &#x200B;](https://spectrum.adobe.com/static/icons/workflow_18/Smock_SortOrderUp_18_N.svg) プログラムの上または下の並べ替えはそれぞれ。
-* ![従来のグリッド表示アイコン &#x200B;](https://spectrum.adobe.com/static/icons/workflow_18/Smock_ClassicGridView_18_N.svg) / ![&#x200B; テキストの箇条書きアイコンまたはリスト &#x200B;](https://spectrum.adobe.com/static/icons/workflow_18/Smock_TextBulleted_18_N.svg) グリッドフォームまたはリストフォーム内のプログラムをそれぞれ表示します。
+* 並べ替え順を下に並べ替え/並べ替え順を上に並べ替えアイコン – プログラムをそれぞれ上または下に並べ替えます。
+* 従来のグリッド表示アイコン / テキストの箇条書きアイコンまたはリスト – それぞれグリッドフォームまたはリストフォームでプログラムを表示します。
 
 #### プログラムカード {#program-cards}
 
@@ -136,11 +133,11 @@ Cloud Manager UI は、主に次の 2 つのグラフィカルインターフェ
 * 設定済みのソリューション
 * 作成日
 
-「![情報」アイコン &#x200B;](/help/getting-started/assets/Info.svg)をクリックすると、プログラムに関する追加情報にすばやくアクセスできます（リスト表示で便利です）。
+「情報」アイコンをクリックすると、プログラムに関する追加情報にすばやくアクセスできます（リスト表示で便利です）。
 
 Cloud Manager AMS![&#128279;](/help/getting-started/assets/cloud-manager-information-view.png)の情報ポップアップ
 
-![詳細アイコンをクリックすると、省略記号](https://spectrum.adobe.com/static/icons/workflow_18/Smock_More_18_N.svg)でプログラムに対して実行できる追加のアクションにアクセスできます。
+「その他」アイコンをクリックすると、省略記号を使用して、プログラムに対して実行できる追加のアクションにアクセスできます。
 
 ![プログラムの省略記号ボタン](/help/getting-started/assets/cloud-manager-program-ellipsis.png)
 
