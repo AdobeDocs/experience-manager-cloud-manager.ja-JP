@@ -16,11 +16,9 @@ role_v2:
     internal-label: Admin
 source-git-commit: 628eceafe63153d64151937df85937135bdc8e7b
 workflow-type: tm+mt
-source-wordcount: 421
+source-wordcount: '421'
 ht-degree: 60%
-
 ---
-
 # 主な概念 {#key-concepts}
 
 Cloud Managerには、多くの概念と用語が含まれています。 この記事では、Cloud Managerの使用を開始する際に最も重要な概念の一部をまとめます。
