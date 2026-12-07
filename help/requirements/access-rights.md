@@ -13,11 +13,9 @@ role_v2:
     internal-label: Admin
 source-git-commit: 908623687cda88dd34c8c46c7bad3546a222fb8d
 workflow-type: tm+mt
-source-wordcount: 238
+source-wordcount: '238'
 ht-degree: 34%
-
 ---
-
 # アクセス権限 {#access-rights}
 
 Adobe ID の概要と、それを使用して Experience Cloud リソースにアクセスする方法について説明します。
@@ -26,7 +24,7 @@ Adobe ID の概要と、それを使用して Experience Cloud リソースに�
 
 オンボーディングプロセスの一環として、Adobeでは、Adobe Identity Management システム（IMS）で会社用の組織IDを作成します。 IMS では、すべてのユーザーとその権限が管理されます。 この組織のメンバーである必要があり、[!UICONTROL Experience Cloud] サービスへのアクセス権が付与されている各ユーザーには、Adobe IDが必要です。
 
-Adobe IDについて詳しくは、[Adobe ID タイプの管理](https://helpx.adobe.com/jp/business/enterprise/set-up-your-organization/identity.html)を参照して、使用可能なID タイプのいずれかを使用してAdobe IDを取得する方法について詳しく説明してください。
+Adobe IDについて詳しくは、[Adobe ID タイプの管理](https://helpx.adobe.com/business/enterprise/set-up-your-organization/identity.html)を参照して、使用可能なID タイプのいずれかを使用してAdobe IDを取得する方法について詳しく説明してください。
 
 ### ユーザーと役割 {#users-and-roles}
 

@@ -16,18 +16,16 @@ role_v2:
     internal-label: Admin
 source-git-commit: 628eceafe63153d64151937df85937135bdc8e7b
 workflow-type: tm+mt
-source-wordcount: 421
+source-wordcount: '421'
 ht-degree: 60%
-
 ---
-
 # 主な概念 {#key-concepts}
 
 Cloud Managerには、多くの概念と用語が含まれています。 この記事では、Cloud Managerの使用を開始する際に最も重要な概念の一部をまとめます。
 
 ## アプリケーション {#application}
 
-また、アプリケーションは、特定の使用例とニーズに応じて基盤となる[ソリューション](#solution)（AEM Sites や AEM Assets など）を適応させるために顧客が作成したカスタマイズと設定のセットです。 アプリケーションは、複数の[&#x200B; アーティファクト &#x200B;](#artifact)で構成される論理ユニットです。
+また、アプリケーションは、特定の使用例とニーズに応じて基盤となる[ソリューション](#solution)（AEM Sites や AEM Assets など）を適応させるために顧客が作成したカスタマイズと設定のセットです。 アプリケーションは、複数の[ アーティファクト ](#artifact)で構成される論理ユニットです。
 
 アプリケーションの例は、架空の [WKND ライフスタイルアプリケーション](https://experienceleague.adobe.com/ja/docs/experience-manager-learn/getting-started-wknd-tutorial-develop/overview)です。
 
@@ -61,7 +59,7 @@ Git リポジトリは、顧客固有のソースコードが保存されてい�
 
 ## 製品 {#product}
 
-製品は、組織でライセンスされた[ソリューション](#solution)に含まれる機能の特定のセットです。 組織内の異なる[&#x200B; プログラム &#x200B;](#program)には、AEM Sites、AEM Assets、AEM Formsなど、異なる製品セットを使用する権利があります。
+製品は、組織でライセンスされた[ソリューション](#solution)に含まれる機能の特定のセットです。 組織内の異なる[ プログラム ](#program)には、AEM Sites、AEM Assets、AEM Formsなど、異なる製品セットを使用する権利があります。
 
 ## プログラム {#program}
 
@@ -73,4 +71,4 @@ Git リポジトリは、顧客固有のソースコードが保存されてい�
 
 ## ステップ {#step}
 
-ステップは、[&#x200B; パイプライン &#x200B;](#pipeline)のコンポーネントとして何らかの作業単位を実行するように設定された命令セットです。
+ステップは、[ パイプライン ](#pipeline)のコンポーネントとして何らかの作業単位を実行するように設定された命令セットです。
